@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>File Metadata Microservice</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f6f7;
+      text-align: center;
+      padding: 40px;
+    }
+
+    h1 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .container {
+      background: white;
+      padding: 30px;
+      width: 70%;
+      margin: auto;
+      border: 1px solid #ccc;
+    }
+
+    input {
+      margin: 10px;
+    }
+
+    button {
+      padding: 8px 20px;
+      cursor: pointer;
+    }
+
+    footer {
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>API Project: File Metadata Microservice</h1>
+
+  <h3>Usage:</h3>
+  <p>Please Upload a File ...</p>
+
+  <div class="container">
+    <form action="/api/fileanalyse" method="post" enctype="multipart/form-data">
+      <input type="file" name="upfile">
+      <br>
+      <button type="submit">Upload</button>
+    </form>
+  </div>
+
+</body>
+</html>

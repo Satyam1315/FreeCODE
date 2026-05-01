@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Timestamp Microservice</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f6f7;
+      text-align: center;
+      padding: 40px;
+    }
+
+    h1 {
+      font-size: 40px;
+      margin-bottom: 20px;
+    }
+
+    .container {
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      width: 60%;
+      margin: auto;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      margin-top: 20px;
+    }
+
+    a {
+      color: #007bff;
+      text-decoration: none;
+      display: block;
+      margin: 8px 0;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .output {
+      background: #eee;
+      padding: 10px;
+      border-radius: 5px;
+      margin-top: 10px;
+      font-family: monospace;
+    }
+
+    footer {
+      margin-top: 20px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Timestamp Microservice</h1>
+
+  <div class="container">
+    <h2>Usage:</h2>
+
+    <a href="/api/2015-12-25">api/2015-12-25</a>
+    <a href="/api/1451001600000">api/1451001600000</a>
+
+    <h2>Output:</h2>
+
+    <div class="output">
+      {"unix":1451001600000, "utc":"Fri, 25 Dec 2015 00:00:00 GMT"}
+    </div>
+
+  </div>
+
+</body>
+</html>
